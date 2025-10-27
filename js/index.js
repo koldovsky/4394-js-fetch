@@ -5,6 +5,7 @@ function init() {
   import('./index.animated-carousel.js');
   import('./index.product-list.js');
   import('./index.contact-form.js');
+  import('./index.chat.js');
 }
 
 const totalPartials = document.querySelectorAll(
