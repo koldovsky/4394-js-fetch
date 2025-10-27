@@ -1,0 +1,17 @@
+.product-carousel {
+    display: grid;
+    grid-template-columns: 100px 1fr 100px;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+
+    .product-carousel__items {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+
+        img {
+            width: 100%;
+        }
+    }
+}

@@ -1,0 +1,88 @@
+.animated-carousel {
+  position: relative;
+  padding: 2rem 0;
+}
+
+.animated-carousel__viewport {
+  overflow: hidden;
+}
+
+.animated-carousel__track {
+  display: flex;
+  width: 100%;
+  will-change: transform;
+}
+
+.animated-carousel__slide {
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.animated-carousel__image {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 280px;
+}
+
+.animated-carousel__control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.animated-carousel__control:hover,
+.animated-carousel__control:focus-visible {
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.animated-carousel__control:focus-visible {
+  outline: 2px solid var(--color-accent, #222);
+  outline-offset: 3px;
+}
+
+.animated-carousel__control--prev {
+  left: 0.75rem;
+}
+
+.animated-carousel__control--next {
+  right: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .animated-carousel__image {
+    max-width: 340px;
+  }
+
+  .animated-carousel__control--prev {
+    left: 1rem;
+  }
+
+  .animated-carousel__control--next {
+    right: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .animated-carousel {
+    padding: 3rem 0;
+  }
+
+  .animated-carousel__image {
+    max-width: 380px;
+  }
+}
